@@ -4,7 +4,7 @@ PHP Curl Class. Require php >= 7.4
 
 Installation
 ```
-composer require mehmetbeyhz/mclient:dev-master
+composer require mt-ks/mclient
 ```
 
 ## GET
