@@ -1,7 +1,8 @@
 {
-    "name": "mehmetbeyhz/mclient",
-    "version": "1.0",
+    "name": "mt-ks/mclient",
     "description": "Php Curl Class",
+    "type": "library",
+    "homepage": "https://github.com/mt-ks/mClient",
     "license": "MIT",
     "authors": [
         {
@@ -18,5 +19,8 @@
         "ext-json": "*",
         "ext-curl": "*",
         "php": ">=7.4"
+    },
+    "replace": {
+        "mehmetbeyhz/mclient": "*"
     }
 }
